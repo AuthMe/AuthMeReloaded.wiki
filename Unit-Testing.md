@@ -16,7 +16,22 @@ While we don't use behavior-driven development, the typical format of the tests 
 - `when` is the command to test. Typically one line with a method call of the class that is being tested.
 - `then` verifies the result
 
-#### Example
+The examples further below should illustrate how this works.
+
+## The Wrapper Class
+Mockito cannot mock all classes and methods – classes and methods may not be `final`, and methods may not be `static`. Since we make heavy use of singletons in AuthMe which are retrieved from a static method, we use a Wrapper class to retrieve these entities. The Wrapper class is not static (i.e. it can be mocked) and simply delegates to `static` or `final` methods, such as in `getAuthMe()`:
+
+```java
+public AuthMe getAuthMe() {
+  return AuthMe.getInstance();
+}
+```
+
+Classes getting the `AuthMe` instance through `new Wrapper().getAuthMe()` can then be unit tested without a real AuthMe instance. If classes retrieve `AuthMe` directly with `AuthMe.getInstance()`, unit testing is made a lot more difficult, to the point that we might require reflections to set a mock singleton.
+
+As an exception, we use static methods for our utility classes (as is usual) and don't mock the calls to them because utility methods should be stateless and should not execute anything _heavy_ like performing IO operations.
+
+## Examples
 Note that the following is a made up test and doesn't correspond to any existing classes in AuthMe. Given the following method:
 ```java
 public static boolean isLoggedIn(CommandSender sender) {
