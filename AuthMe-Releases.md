@@ -1,4 +1,3 @@
-# AuthMe Releases
 The AuthMe project is _built_ after a change to the code, i.e. the code is wrapped into a .jar that you can use for your server. We use Jenkins to do this automatically for us:
 
 - [AuthMeReloaded-**Dev** Jenkins](http://ci.xephi.fr/job/AuthMeReloaded-Dev/) – run after every change
