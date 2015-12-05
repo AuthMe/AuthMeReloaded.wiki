@@ -1,4 +1,3 @@
-## General coding guidelines
 - Use indentation of four spaces
 - Always wrap structures like `if`, `while` with braces (never `if (isTrue) doThis();`)
 - Fields should not be public – use getters and setters where appropriate
