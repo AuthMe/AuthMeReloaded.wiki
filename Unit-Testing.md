@@ -1,4 +1,3 @@
-# Unit Testing
 ## Principles
 Unit tests are for testing a _unit_: a particular class' methods are tested (ideally) in isolation to ensure that the logic contained within the class corresponds to our expectations. In contrast, _integration tests_ would verify that two or more components interact correctly.
 
