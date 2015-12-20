@@ -1,4 +1,4 @@
-This page is a technical description of how commands of AuthMe are registered and handled.
+This page is a technical description of how the commands of AuthMe are registered and handled.
 
 ### Overview
 The following overview shows the most important players in the command handling process.
@@ -15,7 +15,7 @@ In AuthMe, we call _labels_ any tokens at the beginning that lead to a command, 
 
 The first job is to determine which of the _parts_ are _labels_ and _arguments_. If the parts could be mapped to a command description and the number of arguments is valid according to the CommandDescription, we speak of a successful mapping. For example, `/authme register billy pass123` leads to the command description for the admin registration command and leaves us with the arguments `billy, pass123`. The command description defines two mandatory arguments, so the argument count matched and we have a successful mapping.
 
-**Safe assumption:** It is safe to assume while programming that there will be at most 2 labels. Any more would unnecessarily complicate our command structure and our code. There is a test verifying that no command description is initialized with more than two labels. Nevertheless, you are still encouraged to write logic related to labels generically if it is not a lot more complicated.
+**Safe assumption:** It is safe to assume while programming that there will be at most 2 labels to access a command (such as `/authme register`, whereas `/authme user register` – with three labels – cannot occur). Any more would unnecessarily complicate our command structure and our code. There is a test verifying that no command description is initialized with more than two labels. Nevertheless, you are still encouraged to write logic related to labels generically if it is not a lot more complicated.
 
 ### Permissions check
 Permission-related logic is handled in the `permission` package. The CommandHandler class passes the command sender and the command description to the PermissionsManager to query whether the user may invoke the command.
