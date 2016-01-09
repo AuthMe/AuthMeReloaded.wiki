@@ -26,3 +26,8 @@ If the permissions check is successful, the command can be invoked. Each command
 An `ExecutableCommand` instance may call further objects, typically for asynchronous processing when database calls are involved. In such cases, the `ExecutableCommand` typically does as much validation as necessary which doesn't require I/O operations (e.g. does the password confirmation match?, is the player online?) and then passes the data on to an async task which handles interactions with the database.
 
 **Safe assumption:** Within an `ExecutableCommand`, it is safe to assume that all mandatory arguments defined in the corresponding command description(s) are present. The command handler will not execute a command if the argument count does not match.
+
+### Constructor graph
+The following graph shows the dependencies of the command classes and in which order they are instantiated.
+
+![Command class constructor graph](http://s12.postimg.org/6unz23act/Untitled_Diagram_1_1_1_1.png)
