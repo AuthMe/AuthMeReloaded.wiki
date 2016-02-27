@@ -1,4 +1,3 @@
-# Hooking into AuthMe
 A technical description for plugin developers on how to interact with AuthMe.
 
 ### API
