@@ -20,7 +20,7 @@ To create a `SampleCommand` instance, we need to locate the instance of `UserSer
 SampleCommand cmd = new SampleCommand(userService, permissionsManager);
 ```
 
-As the application grows, the number of classes and their dependencies grows and we end up with large chunks of code for initializing all classes of interest.
+As the application grows, the number of classes and their dependencies increases and we end up with large chunks of code for initializing all classes of interest.
 
 
 A dependency **injector** takes care of this for us. It detects the dependencies of a class at runtime and invokes the constructor for us:
@@ -74,7 +74,7 @@ Field injection requires that the class have a no-arguments constructor of any v
 
 ### Instantiation fallback
 
-As a fallback to make things running smoothly and avoid unnecessary empty constructors with `@Inject`, the injector also instantiates classes that have a no-arg constructor with no `@Inject` fields.
+As a fallback to make things running smoothly and avoid unnecessary empty constructors with `@Inject`, the injector also instantiates classes that have a no-arg constructor and no `@Inject` fields. :warning: Unlike the injection methods, the constructor must be public for this fallback!
 
 ### Method injection
 
