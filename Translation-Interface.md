@@ -26,9 +26,7 @@ Enter language code of messages to export:
 ---
 
 ### Running tool tasks
-Tool tasks are located in `src/tools`. Execute the `ToolsRunner` class, which will prompt you for the task to run.
-
-If your IDE does not recognize the class as runnable (because src/tools is not marked as a source folder in pom.xml), in IntelliJ you can right-click src/tools and "Mark as test directory". In eclipse, you can select `Build Path > Use as Source Folder` on the folder.
+Tool tasks are located in `src/test/java/tools`. Execute the `ToolsRunner` class, which will prompt you for the name of the task to run.
 
 ### Authorization to export messages to the server
 Updating the messages on the server (i.e. doing `exportMessages`) is protected by an IP address whitelist. If your request is rejected, go to `https://jalu.ch/ext/authme/admin` (login prompt) and add your IP address. 
