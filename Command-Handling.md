@@ -3,10 +3,11 @@ This page is a technical description of how the commands of AuthMe are registere
 ### Overview
 The following overview shows the most important players in the command handling process.
 
-![Command handling overview](http://s1.postimg.org/95aukee3z/cmd_handling.png)
+![Command handling overview](http://s33.postimg.org/t45b4jxbj/Untitled_Diagram.png)
+
 
 ### Command registration
-We use `CommandDescription` objects to define the commands available in AuthMe. These objects do not contain any logic of the command but contain all of the necessary information to invoke the command it describes: the labels to access the command (e.g. must use `/authme register` or `/authme reg`), the necessary number of arguments and a link to the actual command implementation.
+We use `CommandDescription` objects to define the commands available in AuthMe. These objects do not contain any logic of the command but contain all of the necessary information to invoke the command it describes: the labels to access the command (e.g. must use `/authme register` or `/authme reg`), the necessary number of arguments and a reference to the actual command implementation.
 
 ### Mapping of incoming commands
 When a command is invoked, Bukkit (or Spigot) passes the information to the plugin with the arguments `String commandLabel, String[] args`. The Bukkit command label simply contains the first "word" of a command (e.g. `authme` in `/authme reload`) and the Bukkit arguments are the rest.
@@ -26,8 +27,3 @@ If the permissions check is successful, the command can be invoked. Each command
 An `ExecutableCommand` instance may call further objects, typically for asynchronous processing when database calls are involved. In such cases, the `ExecutableCommand` typically does as much validation as necessary which doesn't require I/O operations (e.g. does the password confirmation match?, is the player online?) and then passes the data on to an async task which handles interactions with the database.
 
 **Safe assumption:** Within an `ExecutableCommand`, it is safe to assume that all mandatory arguments defined in the corresponding command description(s) are present. The command handler will not execute a command if the argument count does not match.
-
-### Constructor graph
-The following graph shows the dependencies of the command classes and in which order they are instantiated.
-
-![Command class constructor graph](http://s12.postimg.org/6unz23act/Untitled_Diagram_1_1_1_1.png)
