@@ -5,9 +5,9 @@ The following settings have an influence on the spawn feature, listed by priorit
 
 1. `settings.restrictions.noTeleport` — if set to true, AuthMe will _never_ teleport players
 1. `settings.restrictions.spawnPriority` — list of spawns to consider by priority (supported: authme, essentials, multiverse, default)
-1. `settings.restrictions.teleportUnAuthedToSpawn` — if set to true, teleports players to spawn when they join. Once they log in, they are teleported back to their original location
 1. `settings.restrictions.ForceSpawnLocOnJoin.enabled` — if set to true, players are teleported to spawn _after_ having logged in successfully
 1. `settings.restrictions.ForceSpawnLocOnJoin.worlds` — limits the above feature only to the given worlds (case-sensitive)
+1. `settings.restrictions.teleportUnAuthedToSpawn` — if set to true, teleports players to spawn when they join. Once they log in, they are teleported back to their original location
 
 --
 Related: `settings.restrictions.SaveQuitLocation` must be true for the quit location to be saved
