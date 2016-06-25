@@ -7,7 +7,7 @@ Some tips and recommendations for people who want to work on AuthMe.
 
 - If `@Inject` fields are marked with the "never declared" warning, go to Settings > search "unused declaration," select the Java one and press the button "Configure annotations." Add `@Inject` and `@InjectDelayed`.
 
-- Make issue numbers in commit messages clickable by going to Settings > search "issue navigation", add a new rule:
+- You can make issue numbers in commit messages clickable by going to Settings > search "issue navigation", add a new rule:
 ```
 Issue ID: #(\d+)
 Issue link: https://github.com/Xephi/AuthMeReloaded/issues/$1
