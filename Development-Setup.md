@@ -13,4 +13,15 @@ Issue ID: #(\d+)
 Issue link: https://github.com/Xephi/AuthMeReloaded/issues/$1
 ```
 
-- Cannot run unit tests? Something about missing argLine? Go to settings > search "Running Tests" and uncheck "argLine"
+- Do you get an error message "missing argLine" when trying to run unit tests? Go to settings > search "Running Tests" and uncheck "argLine"
+
+# Forking AuthMe
+- Please fork the [AuthMe-Team/AuthMeReloaded](https://github.com/AuthMe-Team/AuthMeReloaded) repo, NOT the one under Xephi's name. The AuthMe-Team repo is sometimes hundreds of commits ahead.
+
+- Tip: add the AuthMe-Team repository to Git. Execute in console: `git remote add upstream https://github.com/AuthMe-Team/AuthMeReloaded.git`. In IntelliJ use Ctrl+Shift+A > "fetch" and you will see the branches of your repository as well as of the AuthMe-Team.
+
+- Do not commit _any_ changes to your master. Use it only to keep in sync with the upstream repo. This way you can always pull new changes from the parent repo into your local master without any conflicts. Then you can merge your local master with your custom branches to keep them up to date.
+  - If you commit changes to your fork's master directly, you will generate a merge commit every time you pull new changes from AuthMe-Team/AuthMeReloaded into your local master. This creates unnecessary noise in the Git history and generates ugly pull requests.
+
+# Debugging AuthMe in IntelliJ
+See _[Run Configuration to Debug Bukkit/Minecraft Plugin in IntelliJ IDEA](http://stackoverflow.com/a/29945539)_ on StackOverflow.
