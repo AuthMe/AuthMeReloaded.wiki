@@ -1,0 +1,8 @@
+History of build numbers and the commit that initiated the build on [Jenkins](http://ci.xephi.fr/job/AuthMeReloaded/), for future reference.
+
+
+Build nr. | Commit
+--------- | --------------
+1150 | http://github.com/AuthMe-Team/AuthMeReloaded/commit/74095fec710acccec9b0aeaeb8a581dd53194322
+1140 | http://github.com/AuthMe-Team/AuthMeReloaded/commit/c79857cc14e0630feea5d42d8a9eb0e46d8f547e
+1130 | http://github.com/AuthMe-Team/AuthMeReloaded/commit/5cbb83e15337a2c88ce4cdb52878f8e64f605ec6
