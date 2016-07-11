@@ -3,14 +3,14 @@ History of build numbers and the commit that initiated the build on [Jenkins](ht
 
 Build nr. | Commit
 --------- | --------------
-1200 | http://github.com/AuthMe/AuthMeReloaded/commit/8d54557f3d45fac0d92e036b7feb24748df24693
-1190 | [faddb3f](http://github.com/AuthMe/AuthMeReloaded/commit/faddb3ffac0a64d8f82d41361e2c3d1dc537ed5a)
-1180 | [8f58178](http://github.com/AuthMe/AuthMeReloaded/commit/8f5817883ea3fcc5b4b02e8636f83652e9453b7c)
+1200 | [8d54557](https://github.com/AuthMe/AuthMeReloaded/commit/8d54557f3d45fac0d92e036b7feb24748df24693)
+1190 | [faddb3f](https://github.com/AuthMe/AuthMeReloaded/commit/faddb3ffac0a64d8f82d41361e2c3d1dc537ed5a)
+1180 | [8f58178](https://github.com/AuthMe/AuthMeReloaded/commit/8f5817883ea3fcc5b4b02e8636f83652e9453b7c)
 1170 | [de3f3a4](https://github.com/AuthMe/AuthMeReloaded/commit/de3f3a42ab96a814feb32703df0fd4538861db42)
 1160 | [23836cd](https://github.com/AuthMe/AuthMeReloaded/commit/23836cda6aaff3bd7300f34e00bec2eae42047a5)
-1150 | [74095fe](http://github.com/AuthMe/AuthMeReloaded/commit/74095fec710acccec9b0aeaeb8a581dd53194322)
-1140 | [c79857c](http://github.com/AuthMe/AuthMeReloaded/commit/c79857cc14e0630feea5d42d8a9eb0e46d8f547e)
-1130 | [5cbb83e](http://github.com/AuthMe/AuthMeReloaded/commit/5cbb83e15337a2c88ce4cdb52878f8e64f605ec6)
+1150 | [74095fe](https://github.com/AuthMe/AuthMeReloaded/commit/74095fec710acccec9b0aeaeb8a581dd53194322)
+1140 | [c79857c](https://github.com/AuthMe/AuthMeReloaded/commit/c79857cc14e0630feea5d42d8a9eb0e46d8f547e)
+1130 | [5cbb83e](https://github.com/AuthMe/AuthMeReloaded/commit/5cbb83e15337a2c88ce4cdb52878f8e64f605ec6)
 
 Regex replacement for link (Notepad++):
 - Find: ` (https?://.*?AuthMeReloaded/commit/([0-9a-f]{7})[0-9a-f]{33})`
