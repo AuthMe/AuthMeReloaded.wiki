@@ -1,5 +1,13 @@
 This page contains some details about the purpose of the `@Inject` annotations in AuthMe and how to use them.
 
+- [Purpose](#purpose)
+  - [Inversion of control](#inversion-of-control)
+  - [Dependency injection](#dependency-injection)
+- [Injection methods](#injection-methods)
+  - [Constructor injection](#constructor-injection)
+  - [Field injection](#field-injection)
+  - [@Inject gets singletons](#inject-gets-singletons)
+
 # Purpose
 `@Inject` allows us to use inversion of control more easily.
 
