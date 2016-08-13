@@ -2,6 +2,7 @@ This page contains a list of _breaking changes_, i.e. of changes in AuthMe that 
 
 Version                       | Description
 ----------------------------- | ----------
+5.2 ([2016-08-11](https://github.com/AuthMe/AuthMeReloaded/commit/67d53d0c3c98282b645894a0e7eadaf8cbedcbc7)) | In messages_xx.yml files, `&n` is now the regular format code and `%nl%` is replaced to new line
 5.2 ([2016-06-19](https://github.com/AuthMe-Team/AuthMeReloaded/commit/e1d697d386a1cd94fd09a02654cd7d9eaf854cfe)) | Allowed nickname regex pattern now case-sensitive
 5.2 ([2016-05-29](https://github.com/AuthMe-Team/AuthMeReloaded/commit/52c0c7dd640217572d32587237abedb9cc35fca3)) | "Allow all commands if registration is optional" feature dropped
 5.2 ([2016-05-03](https://github.com/AuthMe-Team/AuthMeReloaded/commit/0ea95fb93c5b8408d6cb34c8de381dbce06060d5)) | Force spawn settings are grouped together (settings should migrate automatically)
