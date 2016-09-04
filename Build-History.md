@@ -3,9 +3,12 @@ History of build numbers and the commit that initiated the build on [Jenkins](ht
 
 Build nr. | Commit
 --------- | --------------
-1280 | http://github.com/AuthMe/AuthMeReloaded/commit/87d36f69cf4469b6b654769a4972d36eb20a7dce
-1270 | http://github.com/AuthMe/AuthMeReloaded/commit/168186321c08c443440035678c91cb201cdc08a4
-1260 | http://github.com/AuthMe/AuthMeReloaded/commit/af48c2fc2aa66c00bb319e1a128d8b431d8ea03e
+1310 | [945c9e9](https://github.com/AuthMe/AuthMeReloaded/commit/945c9e9587e5b58ddef33ecedd4f25662ae0f206)
+1300 | [b07e60a](https://github.com/AuthMe/AuthMeReloaded/commit/b07e60a807aa7ebccc0d06ba6d8a86f8a0b237c4)
+1290 | [14900d8](https://github.com/AuthMe/AuthMeReloaded/commit/14900d84fa403d2b9dcdb300ba5bf059af60fdef)
+1280 | [87d36f6](https://github.com/AuthMe/AuthMeReloaded/commit/87d36f69cf4469b6b654769a4972d36eb20a7dce)
+1270 | [1681863](https://github.com/AuthMe/AuthMeReloaded/commit/168186321c08c443440035678c91cb201cdc08a4)
+1260 | [af48c2f](https://github.com/AuthMe/AuthMeReloaded/commit/af48c2fc2aa66c00bb319e1a128d8b431d8ea03e)
 1250 | [80337f7](https://github.com/AuthMe/AuthMeReloaded/commit/80337f758b234c28af14e32fe1b33cc9eb3f8e8a)
 1240 | [7fc1953](https://github.com/AuthMe/AuthMeReloaded/commit/7fc195336f9afde3f1baf4ca97eb94d4ad02c752)
 1230 | [0eb1890](https://github.com/AuthMe/AuthMeReloaded/commit/0eb1890cf9f06eb4a2410bcd2f65ef150a76ac92)
