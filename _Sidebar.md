@@ -1,7 +1,9 @@
+- [Home](Home)
 - For plugin users
   - [AuthMe releases (Jenkins)](AuthMe-Releases-(Jenkins))
   - [Breaking changes](Breaking-Changes)
   - [Spawn handling](Spawn-Handling)
+  - [Name restrictions](Name-Restrictions)
 - For developers using AuthMe
   - [Hooking into AuthMe](Hooking-into-AuthMe)
   - [Plugins hooking into AuthMe](Plugins-hooking-into-AuthMe)
