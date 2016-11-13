@@ -3,6 +3,8 @@ History of build numbers and the commit that initiated the build on [Jenkins](ht
 
 Build nr. | Commit
 --------- | --------------
+1440 | [b3e276d](https://github.com/AuthMe/AuthMeReloaded/commit/b3e276d277765ca4fd2f007236caf7b08e9e8b6e)
+1420 | [3dab5cd](https://github.com/AuthMe/AuthMeReloaded/commit/3dab5cd70ce6e391381ac3244f00540f303d9b3e)
 1400 | [7394e00](https://github.com/AuthMe/AuthMeReloaded/commit/7394e004ce3c40da5624f551b2b6390e0ad4fabf)
 1380 | [ff9f50f](https://github.com/AuthMe/AuthMeReloaded/commit/ff9f50f63f1a80f9f555234d5ee18689cf8a8bff)
 1370 | [0aa02b7](https://github.com/AuthMe/AuthMeReloaded/commit/0aa02b70f0f6d46344d9c703dccb700a662e9c6f)
