@@ -1,4 +1,3 @@
-# Name Restrictions and Unrestrictions
 AuthMe supports restrictions and so-called _unrestrictions_ for usernames.
 
 ## Name Restrictions
