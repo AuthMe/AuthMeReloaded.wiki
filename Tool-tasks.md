@@ -51,7 +51,7 @@ NestedTagValue commandsInfo = new NestedTagValue();
 for (Command command : commands) {
   TagValueHolder commandValues = TagValueHolder.create()
     .put("name", command.getName())
-    .put("permission", command.getPermission());
+    .put("perm", command.getPermission());
   commandsInfo.add(commandValues);
 }
 
