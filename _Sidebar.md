@@ -14,5 +14,5 @@
   - [Command handling](Command-Handling)
   - [Dependency injection](Dependency-Injection)
   - [Development setup](Development-Setup)
-  - [Translation interface](Translation-Interface)
+  - [Tool tasks](Tool-tasks)
   - [Unit testing](Unit-Testing)
