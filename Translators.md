@@ -2,7 +2,7 @@ Language | Translators
 -------- | ------------
 bg | @[JunkyBulgaria](https://github.com/JunkyBulgaria)
 br | @[DeathrushW](https://github.com/DeathrushW) @[RoinujNosde](https://github.com/RoinujNosde) @[nathampa0909](https://github.com/nathampa0909) @[evernife](https://github.com/evernife)
-cz | ?
+cz | @[koca2000](https://github.com/koca2000)
 de | @[Platinteufel](https://github.com/Platinteufel) @[EvilOlaf](https://github.com/EvilOlaf) @[irobin591](https://github.com/irobin591)
 en | —
 es | @[jeremy100](https://github.com/jeremy100)
