@@ -4,6 +4,7 @@
   - [Breaking changes](Breaking-Changes)
   - [Spawn handling](Spawn-Handling)
   - [Name restrictions](Name-Restrictions)
+  - [Translators](Translators)
   - [5.2 changelog](5.2-Changelog)
 - For developers using AuthMe
   - [Hooking into AuthMe](Hooking-into-AuthMe)
