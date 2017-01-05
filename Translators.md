@@ -24,4 +24,4 @@ sk | ?
 tr | @[smt287](https://github.com/smt287)
 uk | @[Kixot14](https://github.com/Kixot14) @[Bodyash](https://github.com/Bodyash)
 vn | @[tuanjr](https://github.com/tuanjr) kythuat on Bukkit dev
-zh* | @[lifehome](https://github.com/lifehome) @[i998979](https://github.com/i998979)
+zh* | @[lifehome](https://github.com/lifehome) @[i998979](https://github.com/i998979); zhhk/zhmc: @[tsangsiuki12](https://github.com/tsangsiuki12)
