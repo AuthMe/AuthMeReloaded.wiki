@@ -1,5 +1,10 @@
 Some tips and recommendations for people who want to work on AuthMe.
 
+# Maven
+If the `org.bukkit` classes are not available as a dependency, ensure that the Maven profile "spigot" is enabled. This adds the Spigot API as dependency to the project. Alternatively, you can enable the "bukkit" profile (be sure to disable "spigot" then). This allows us to easily verify that our code compiles against both APIs.
+
+For local development, you can enable the profile "skipLongHashTests". This disables some of the hash algorithm tests and shaves off a substantial amount of time from the build time. 
+
 # IntelliJ
 - Make sure you are running idea**64**.exe if on a 64-bit operating system (faster).
 
