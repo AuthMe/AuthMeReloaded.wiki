@@ -1,6 +1,6 @@
 Language | Translators
 -------- | ------------
-bg | @[JunkyBulgaria](https://github.com/JunkyBulgaria)
+bg | @[JunkyBulgaria](https://github.com/JunkyBulgaria) @[Krokit](https://github.com/Krokit)
 br | @[DeathrushW](https://github.com/DeathrushW) @[RoinujNosde](https://github.com/RoinujNosde) @[nathampa0909](https://github.com/nathampa0909) @[evernife](https://github.com/evernife)
 cz | @[koca2000](https://github.com/koca2000)
 de | @[Platinteufel](https://github.com/Platinteufel) @[EvilOlaf](https://github.com/EvilOlaf) @[irobin591](https://github.com/irobin591)
@@ -21,7 +21,7 @@ pt | @[ice41](https://github.com/ice41)
 ro | @[nicuch](https://github.com/nicuch)
 ru | @[DardBrinza](https://github.com/DardBrinza) @[DenPim](https://github.com/DenPim) @[Bodyash](https://github.com/Bodyash)
 sk | ?
-tr | @[smt287](https://github.com/smt287)
+tr | @[smt287](https://github.com/smt287) @[Twonox](https://github.com/Twonox)
 uk | @[Kixot14](https://github.com/Kixot14) @[Bodyash](https://github.com/Bodyash)
 vn | @[tuanjr](https://github.com/tuanjr) kythuat on Bukkit dev
-zh* | @[lifehome](https://github.com/lifehome) @[i998979](https://github.com/i998979); zhhk/zhmc: @[tsangsiuki12](https://github.com/tsangsiuki12)
+zh* | @[lifehome](https://github.com/lifehome) @[i998979](https://github.com/i998979); zhhk/zhmc: @[tsangsiuki12](https://github.com/tsangsiuki12); zhcn: @[Playhi](https://github.com/Playhi)
