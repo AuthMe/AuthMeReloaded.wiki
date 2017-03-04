@@ -5,6 +5,7 @@
   - [Spawn handling](Spawn-Handling)
   - [Name restrictions](Name-Restrictions)
   - [Registration](Registration)
+  - [Logging](Configuring-logging)
   - [Translators](Translators)
   - [5.2 changelog](5.2-Changelog)
 - For developers using AuthMe
