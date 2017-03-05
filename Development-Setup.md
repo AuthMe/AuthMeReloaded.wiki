@@ -20,6 +20,15 @@ Issue link: https://github.com/Xephi/AuthMeReloaded/issues/$1
 
 - Do you get an error message "missing argLine" when trying to run unit tests? Go to settings > search "Running Tests" and uncheck "argLine"
 
+### Checkstyle
+IntelliJ has a checkstyle plugin that nicely couples with our use of [Code Climate](https://codeclimate.com/github/AuthMe/AuthMeReloaded/issues). With the plugin you can perform the same validations in your IDE as is done on remotely on Code Climate.
+
+- Ctrl+Shift+A, type "Plugins" and search for "Checkstyle". If it doesn't appear click on "Search repositories."
+- Install Checkstyle-IDEA
+- In File > Settings > Other Settings > Checkstyle, add the configuration file (.checkstyle.xml). Don't forget to check the "Active" checkbox.
+
+After this, checkstyle will automatically run on your IDE and rule violations will be shown as warnings.
+
 # Forking AuthMe
 - Please fork the [AuthMe/AuthMeReloaded](https://github.com/AuthMe/AuthMeReloaded) repo, NOT the one under Xephi's name. The AuthMe/AuthMeReloaded repo is sometimes hundreds of commits ahead.
 
