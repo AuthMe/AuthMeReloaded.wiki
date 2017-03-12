@@ -17,7 +17,7 @@ ko | @[wolfwork](https://github.com/wolfwork)
 lt | ?
 nl | @[timvisee](https://github.com/timvisee)
 pl | @[RikoDEV](https://github.com/RikoDEV)
-pt | @[ice41](https://github.com/ice41)
+pt | @[ice41](https://github.com/ice41) @[rafael59r2](https://github.com/rafael59r2)
 ro | @[nicuch](https://github.com/nicuch)
 ru | @[DardBrinza](https://github.com/DardBrinza) @[DenPim](https://github.com/DenPim) @[Bodyash](https://github.com/Bodyash)
 sk | ?
