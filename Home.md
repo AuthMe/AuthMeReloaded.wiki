@@ -9,4 +9,4 @@ If you are using AuthMe on your server, the following pages might be of interest
 
 The remaining Wiki pages are aimed at developers.
 
-![](http://s21.postimg.org/ko610uhol/Authme_Logo2.png)
+![](https://camo.githubusercontent.com/90250ba12052138f71d300d1f25d4032680ac20d/687474703a2f2f6936312e74696e797069632e636f6d2f323931646d34392e706e67)
