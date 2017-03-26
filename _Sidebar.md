@@ -1,0 +1,21 @@
+- [Home](Home)
+- For plugin users
+  - [AuthMe releases (Jenkins)](AuthMe-Releases-(Jenkins))
+  - [Breaking changes](Breaking-Changes)
+  - [Spawn handling](Spawn-Handling)
+  - [Name restrictions](Name-Restrictions)
+  - [Registration](Registration)
+  - [Logging](Configuring-logging)
+  - [Translators](Translators)
+  - [5.2 changelog](5.2-Changelog)
+- For developers using AuthMe
+  - [Hooking into AuthMe](Hooking-into-AuthMe)
+  - [Plugins hooking into AuthMe](Plugins-hooking-into-AuthMe)
+- For developers
+  - [Coding styleguide](AuthMe-Coding-Styleguide)
+  - [Build history](Build-History)
+  - [Command handling](Command-Handling)
+  - [Dependency injection](Dependency-Injection)
+  - [Development setup](Development-Setup)
+  - [Tool tasks](Tool-tasks)
+  - [Unit testing](Unit-Testing)
