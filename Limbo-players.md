@@ -18,18 +18,18 @@ A typical chain of events is:
 1. we add back all properties from the limbo player to the now authenticated player
 
 ### Timing / overriding issues
-One issue with this handling is that if an unauthenticated player is modified, we will override the new changes with the limbo player once he logs in. So a player who gets opped while he isn't logged in will no longer be OP once he logs in. He can only be successfully opped while he is logged in.
+One issue with this handling is that if things are changed for an unauthenticated player, we will override the new changes with the limbo player once he logs in. So a player who is set to be allowed to fly will no longer be able to fly after he logs in.
 
 Consider the following example:
-1. player joins with walk speed = 5
-1. we create a limbo player (keep walk speed = 5 in limbo player, set walk speed = 0 on player)
-1. an admin sets walk speed = 10 on the player
+1. player joins with walk speed 5
+1. we create a limbo player (keep walk speed = 5 in limbo player, set walk speed 0 on player)
+1. an admin sets walk speed 10 on the player
 1. player logs in
-1. we restore limbo properties -> player has walk speed = 5 again
+1. we restore limbo properties -> player has walk speed 5 again
 
-We try to combat such issues by allowing to configure how such properties should be restored. For example, you may choose to keep the maximum speed from player and limbo player, or you can define to set allow flight always to _true_ when a player logs in. You can configure the behavior for each properties in config.yml.
+We try to combat such issues by allowing you to configure how we should restore the limbo properties. For example, you may choose to keep the maximum speed from player and limbo player, or you can define to set "allow flight" always to _true_ when a player logs in. You can configure the behavior for each property in config.yml.
 
-Note that restoring the OP status is not configurable. For security reasons, if an unregistered player is OP, he will no longer be opped once he registers & logs in. Similarly, an unregistered player who gets opped will no longer be OP when he logs in. In order to set someone as OP successfully, he needs to be authenticated.
+Note that restoring the OP status is not configurable. For security reasons, if an unregistered player is OP, he will no longer be OP once he registers & logs in. Similarly, an unregistered player who gets opped will no longer be OP when he logs in. In order to set someone as OP successfully, he needs to be authenticated.
 
 ### Persistence (saving to the file system)
 If your server crashes, we may not get the chance to restore the properties we've removed from the player. So after restarting a crashed server, it may happen that a player will have walk speed 0.
