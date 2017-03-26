@@ -15,7 +15,7 @@ For local development, you can enable the profile "skipLongHashTests". This disa
 - You can make issue numbers in commit messages clickable by going to Settings > search "issue navigation", add a new rule:
 ```
 Issue ID: #(\d+)
-Issue link: https://github.com/Xephi/AuthMeReloaded/issues/$1
+Issue link: https://github.com/AuthMe/AuthMeReloaded/issues/$1
 ```
 
 - Do you get an error message "missing argLine" when trying to run unit tests? Go to settings > search "Running Tests" and uncheck "argLine"
@@ -30,9 +30,7 @@ IntelliJ has a checkstyle plugin that nicely couples with our use of [Code Clima
 After this, checkstyle will automatically run on your IDE and rule violations will be shown as warnings.
 
 # Forking AuthMe
-- Please fork the [AuthMe/AuthMeReloaded](https://github.com/AuthMe/AuthMeReloaded) repo, NOT the one under Xephi's name. The AuthMe/AuthMeReloaded repo is sometimes hundreds of commits ahead.
-
-- Tip: add the AuthMe repository to Git. Execute in console: `git remote add upstream https://github.com/AuthMe/AuthMeReloaded.git`. In IntelliJ use Ctrl+Shift+A > "fetch" and you will see the branches of your repository as well as of the AuthMe-Team.
+- Tip: add the AuthMe repository which you've forked from to Git. Execute in console: `git remote add upstream https://github.com/AuthMe/AuthMeReloaded.git`. In IntelliJ use Ctrl+Shift+A > "fetch" and you will see the branches of your repository as well as of the AuthMe-Team.
 
 - Do not commit _any_ changes to your master. Use it only to keep in sync with the upstream repo. This way you can always pull new changes from the parent repo into your local master without any conflicts. Then you can merge your local master with your custom branches to keep them up to date.
   - If you commit changes to your fork's master directly, you will generate a merge commit every time you pull new changes from AuthMe/AuthMeReloaded into your local master. This creates unnecessary noise in the Git history and generates ugly pull requests.
