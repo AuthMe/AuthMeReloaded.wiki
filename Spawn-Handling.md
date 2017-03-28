@@ -54,4 +54,4 @@ Players who have never played on the server before are teleported to the **first
 - `/authme firstspawn` teleports you to the AuthMe first spawn point
 - `/authme setfirstspawn` sets the AuthMe first spawn point
 
-Permission nodes for the commands are listed on the [command list page](https://github.com/AuthMe-Team/AuthMeReloaded/blob/master/docs/commands.md).
+Permission nodes for the commands are listed on the [command list page](https://github.com/AuthMe/AuthMeReloaded/blob/master/docs/commands.md).
