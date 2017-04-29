@@ -8,6 +8,7 @@
   - [Limbo players](Limbo-players)
   - [Logging](Configuring-logging)
   - [Translators](Translators)
+  - [5.3 changelog](5.3-Changelog)
   - [5.2 changelog](5.2-Changelog)
 - For developers using AuthMe
   - [Hooking into AuthMe](Hooking-into-AuthMe)
