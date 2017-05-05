@@ -6,6 +6,7 @@ cz | @[koca2000](https://github.com/koca2000)
 de | @[Platinteufel](https://github.com/Platinteufel) @[EvilOlaf](https://github.com/EvilOlaf) @[irobin591](https://github.com/irobin591)
 en | —
 es | @[jeremy100](https://github.com/jeremy100)
+et | @[Rvcboy](https://github.com/Rvcboy)
 eu | galaipa on Bukkit Dev (see commit `2119523`)
 fi | ?
 fr | @[Twonox](https://github.com/Twonox)
