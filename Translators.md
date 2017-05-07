@@ -20,7 +20,7 @@ nl | @[timvisee](https://github.com/timvisee)
 pl | @[RikoDEV](https://github.com/RikoDEV)
 pt | @[ice41](https://github.com/ice41) @[rafael59r2](https://github.com/rafael59r2)
 ro | @[nicuch](https://github.com/nicuch)
-ru | @[DardBrinza](https://github.com/DardBrinza) @[DenPim](https://github.com/DenPim) @[Bodyash](https://github.com/Bodyash)
+ru | @[DardBrinza](https://github.com/DardBrinza) @[DenPim](https://github.com/DenPim) @[Bodyash](https://github.com/Bodyash) @[exys228](https://github.com/exys228)
 sk | ?
 tr | @[smt287](https://github.com/smt287) @[Twonox](https://github.com/Twonox)
 uk | @[Kixot14](https://github.com/Kixot14) @[Bodyash](https://github.com/Bodyash)
