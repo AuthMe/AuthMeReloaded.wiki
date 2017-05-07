@@ -1,11 +1,11 @@
 Welcome to the AuthMeReloaded wiki!
 
-If you are using AuthMe on your server, the following pages might be of interest to you:
+Quick links for AuthMe users:
 - [AuthMe releases (Jenkins)](https://github.com/AuthMe/AuthMeReloaded/wiki/AuthMe-Releases-(Jenkins)) &ndash; how to get the latest version of AuthMe
 - [Breaking changes](https://github.com/AuthMe/AuthMeReloaded/wiki/Breaking-Changes)
+- [Available commands](https://github.com/AuthMe/AuthMeReloaded/blob/master/docs/commands.md)
 - [Permission nodes](https://github.com/AuthMe/AuthMeReloaded/blob/master/docs/permission_nodes.md)
-- [Spawn handling](https://github.com/AuthMe/AuthMeReloaded/wiki/Spawn-Handling) (how AuthMe teleports users)
-- ["please-verify" on issues](https://github.com/AuthMe/AuthMeReloaded/wiki/'please-verify'-Label)
+- [Hash algorithms](https://github.com/AuthMe/AuthMeReloaded/blob/master/docs/hash_algorithms.md)
 
 The remaining Wiki pages are aimed at developers.
 
