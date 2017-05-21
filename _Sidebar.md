@@ -6,6 +6,7 @@
   - [Name restrictions](Name-Restrictions)
   - [Registration](Registration)
   - [Limbo players](Limbo-players)
+  - [Converters](Converters)
   - [Logging](Configuring-logging)
   - [Translators](Translators)
   - [5.3 changelog](5.3-Changelog)
