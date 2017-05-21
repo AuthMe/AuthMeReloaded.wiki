@@ -1,11 +1,23 @@
 To switch from another auth plugin to AuthMe, you can preserve your data by using one of our converters. Converters are run as a command, `/authme converter <name>`, and the converters are configured in the "Converter" section of config.yml.
 
+- [AuthMe](#authme): from one database type to another
 - [CrazyLogin](#crazylogin)
 - [LoginSecurity](#loginsecurity)
 - [Rakamak](#rakamak)
+- [RoyalAuth](#royalauth)
 - [vAuth](#vauth)
 - [xAuth](#xauth)
 
+### AuthMe
+It is possible to convert your data from one AuthMe database type to another.
+
+#### SQLite to MySQL
+Command: `/authme converter sqliteToSql`  
+Set your config.yml to use the MySQL database you want to convert to. The SQLite database must be in `plugins/AuthMe` and have the same name as the configured database name ("DataSource.mySQLDatabase" in config.yml).
+
+#### MySQL to SQLite
+Command: `/authme converter mysqlToSqlite`  
+Set your config.yml to use the SQLite database you want to convert to. The MySQL settings in config.yml are used to connect to the MySQL database.
 
 ### CrazyLogin
 Command: `/authme converter crazylogin`  
