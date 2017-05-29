@@ -4,7 +4,7 @@ You can get the latest versions ("Dev versions") of AuthMe from Jenkins:
 
 #### Which JAR file to choose
 We build AuthMe in three different formats:
-- AuthMe-...-**legacy**.jar — for Minecraft 1.7.10 and Cauldron (contains required version of Google Guava)
+- AuthMe-...-**legacy**.jar — for Spigot/Paper 1.7.10, 1.8.X, 1.9.X, 1.10.X, 1.11.X and Cauldron (contains required version of Google Guava)
 - AuthMe-...-**spigot**.jar – typically what you want if the _legacy_ JAR doesn't apply to you
 - AuthMe-...-**noshade**.jar – for developers only; this is the project without any shaded dependencies
 
