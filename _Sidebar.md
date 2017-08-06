@@ -16,7 +16,6 @@
   - [Plugins hooking into AuthMe](Plugins-hooking-into-AuthMe)
 - For developers
   - [Coding styleguide](AuthMe-Coding-Styleguide)
-  - [Build history](Build-History)
   - [Command handling](Command-Handling)
   - [Dependency injection](Dependency-Injection)
   - [Development setup](Development-Setup)
