@@ -7,7 +7,7 @@ de | @[Platinteufel](https://github.com/Platinteufel) @[EvilOlaf](https://github
 en | —
 eo | @[Foorack](https://github.com/Foorack) @[Fer22f](https://github.com/Fer22f)
 es | @[jeremy100](https://github.com/jeremy100)
-et | @[Rvcboy](https://github.com/Rvcboy)
+et | @[Rvcboy](https://github.com/Rvcboy) @[Bl4ckSpr4y](https://github.com/Bl4ckSpr4y)
 eu | galaipa on Bukkit Dev (see commit `2119523`)
 fi | ?
 fr | @[Twonox](https://github.com/Twonox)
