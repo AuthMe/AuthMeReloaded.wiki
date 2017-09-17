@@ -3,7 +3,7 @@ Language | Translators
 bg | @[JunkyBulgaria](https://github.com/JunkyBulgaria) @[Krokit](https://github.com/Krokit)
 br | @[DeathrushW](https://github.com/DeathrushW) @[RoinujNosde](https://github.com/RoinujNosde) @[nathampa0909](https://github.com/nathampa0909) @[evernife](https://github.com/evernife)
 cz | @[koca2000](https://github.com/koca2000)
-de | @[Platinteufel](https://github.com/Platinteufel) @[EvilOlaf](https://github.com/EvilOlaf) @[irobin591](https://github.com/irobin591)
+de | @[Platinteufel](https://github.com/Platinteufel) @[EvilOlaf](https://github.com/EvilOlaf) @[irobin591](https://github.com/irobin591) @[dboecker](https://github.com/dboecker)
 en | —
 eo | @[Foorack](https://github.com/Foorack) @[Fer22f](https://github.com/Fer22f)
 es | @[jeremy100](https://github.com/jeremy100)
