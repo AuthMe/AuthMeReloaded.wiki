@@ -1,11 +1,11 @@
 A technical description for plugin developers on how to interact with AuthMe.
 
 ### API
-We offer an API for performing actions and queries in AuthMe, see [NewAPI](http://ci.xephi.fr/job/AuthMeReloaded/javadoc/fr/xephi/authme/api/NewAPI.html). You can get the `NewAPI` object the following way:
+We offer an API for performing actions and queries in AuthMe, see [AuthMeApi](http://ci.xephi.fr/job/AuthMeReloaded/javadoc/fr/xephi/authme/api/v3/AuthMeApi.html). You can get the `AuthMeApi` object the following way:
 ```java
-import fr.xephi.authme.api.NewAPI;
+import fr.xephi.authme.api.v3.AuthMeApi;
 // ...
-NewAPI authmeApi = NewAPI.getInstance();
+AuthMeApi authmeApi = AuthMeApi.getInstance();
 ```
 The individual methods are described in the Javadoc (see link above).
 
