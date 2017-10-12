@@ -1,12 +1,12 @@
 ##The AuthMeReloaded development team
 
 **Active members:**
-| **Nickname**   | **Realname**    | **Role**                       |
+|**Nickname**|**Realname** |**Role**                    |
 |------------|-------------|----------------------------|
 | @ljacqu    |             | main developer             |
 | @sgdc3     | Gabriele C. | project manager, developer |
 | @HexelDev  |             | developer                  |
-| @games647 |             | developer                  |
+| @games647  |             | developer                  |
 
 **Inactive members:**
 | **Nickname**  | **Realname**           | **Role**                          |
