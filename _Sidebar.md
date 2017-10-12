@@ -8,6 +8,7 @@
   - [Limbo players](Limbo-players)
   - [Converters](Converters)
   - [Logging](Configuring-logging)
+  - [Development team](Development-team)
   - [Translators](Translators)
   - [5.3 changelog](5.3-Changelog)
   - [5.2 changelog](5.2-Changelog)
