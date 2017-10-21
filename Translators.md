@@ -12,7 +12,7 @@ eu | galaipa on Bukkit Dev (see commit `2119523`)
 fi | ?
 fr | @[Twonox](https://github.com/Twonox)
 gl | ?
-hu | @[rErEaT](https://github.com/rErEaT)
+hu | @[rErEaT](https://github.com/rErEaT) @[montlikadani](https://github.com/montlikadani)
 id | @[DNx5](https://github.com/DNx5)
 it | @[Maxetto](https://github.com/Maxetto)
 ko | @[wolfwork](https://github.com/wolfwork)
