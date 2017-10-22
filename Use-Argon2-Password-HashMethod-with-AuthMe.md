@@ -18,6 +18,6 @@ We wrote IN THEORY cause the Makefile tell to do with MINGW but we cannot test t
 
 ## Modify your authme config.yml : 
 ```yaml
-    password_encryption:
-        encryption_algorithm: ARGON2
+    security:
+        passwordHash: 'ARGON2'
 ```
