@@ -8,7 +8,7 @@
   - [Limbo players](Limbo-players)
   - [Converters](Converters)
   - [Logging](Configuring-logging)
-  - [Use Argon2](Use-Argon2-Password-HashMethod-with-AuthMe)
+  - [Use Argon2](Argon2-as-Password-Hash)
   - [Development team](Development-team)
   - [Translators](Translators)
   - [5.3 changelog](5.3-Changelog)
