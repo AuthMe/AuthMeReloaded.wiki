@@ -41,3 +41,5 @@ See _[Run Configuration to Debug Bukkit/Minecraft Plugin in IntelliJ IDEA](http:
 If you get `ClassDefNotFoundError`, make sure you extract all dependencies into the JAR. Right-click the dependencies on the right and select "Extract Into Output Root." Then move them inside the JAR file.
 
 ![Screenshot dependencies setup](http://jalu.ch/ext/authme-docs/intellij_extracted_dependencies.png)
+
+Run the server with VM option `-Dbstats.relocatecheck=false` to avoid bStats from throwing an error because it isn't relocated in the locally built JAR.
