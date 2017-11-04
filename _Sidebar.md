@@ -9,6 +9,7 @@
   - [Converters](Converters)
   - [Logging](Configuring-logging)
   - [Use Argon2](Argon2-as-Password-Hash)
+  - [Forum integrations](Forum-integrations)
   - [Development team](Development-team)
   - [Translators](Translators)
   - [5.3 changelog](5.3-Changelog)
