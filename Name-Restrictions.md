@@ -3,12 +3,12 @@ AuthMe supports restrictions and so-called _unrestrictions_ for usernames.
 ## Name Restrictions
 Names can be restricted to IP addresses or host names. An example in config.yml:
 ```yaml
-	# To activate the restricted user feature you need
-	# to enable this option and configure the AllowedRestrictedUser field.
-	AllowRestrictedUser: true
-	# The restricted user feature will kick players listed below
-	# if they don't match the defined IP address. Names are case-insensitive.
-	AllowedRestrictedUser:
+        # To activate the restricted user feature you need
+        # to enable this option and configure the AllowedRestrictedUser field.
+        AllowRestrictedUser: true
+        # The restricted user feature will kick players listed below
+        # if they don't match the defined IP address. Names are case-insensitive.
+        AllowedRestrictedUser:
         - admin;127.0.0.1
         - admin;123.45.67.89
         - billy;34.56.78.90
