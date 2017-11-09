@@ -2,6 +2,8 @@ This page contains a list of _breaking changes_, i.e. of changes in AuthMe that 
 
 Version                       | Description
 ----------------------------- | ----------
+5.4 ([2017-08-31](https://github.com/AuthMe/AuthMeReloaded/commit/b96ae61697f79c22c053dc174edfab4ff84a86c0)) | Removed hook for PermissionsBukkit
+5.4 ([2017-08-31](https://github.com/AuthMe/AuthMeReloaded/commit/b96ae61697f79c22c053dc174edfab4ff84a86c0)) | Removed hook into CombatTagPlus
 5.3 ([2017-04-14](https://github.com/AuthMe/AuthMeReloaded/commit/8ecdd1f4d3d325bebc64356f0d18d24ba6ac5fe8)) | API.java class has been removed; use the api.v3.AuthMeApi class instead.
 5.3 ([2017-03-24](https://github.com/AuthMe/AuthMeReloaded/commit/2f90a45f4351d80c4b04d5ca9d07f3ebf2ed62d6)) | `removeSpeed` option no longer exists; speed is removed from unauthenticated players if `allowMovement` is `false`
 5.3 ([2017-03-22](https://github.com/AuthMe/AuthMeReloaded/commit/7d4bfcd99d54f858974174e91fd53dfa89007a9f)) | Command `/email recovery <email> <code>` has been renamed to `/email code <code>`
