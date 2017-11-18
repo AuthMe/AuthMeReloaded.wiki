@@ -48,7 +48,7 @@ MySQL columns in config.yml:
     # Column for storing player LastLocation - Yaw
     mySQLlastlocYaw: 'authme_loc_yaw'
     # Column for storing player LastLocation - Pitch
-    mySQLlastlocPitch: 'autme_loc_pitch'
+    mySQLlastlocPitch: 'authme_loc_pitch'
 ```
 
 Note: cannot use registration date from phpBB because it is in seconds, while AuthMe stores the timestamp in milliseconds.
