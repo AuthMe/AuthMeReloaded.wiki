@@ -18,7 +18,6 @@ Plugin      | Source code
 CreativeLimiter | [Github](https://github.com/Shevchik/CreativeLimiter/blob/master/src/creativeLimiter/misc/JoinGamemodeChanger.java)
 Elementals | [Github](https://github.com/nicuch/Elementals/blob/master/src/ro/nicuch/elementals/hook/NCPHookListener.java)
 NoMult | [Github](https://github.com/Korvinius/NoMult/blob/master/src/net/wealth_mc/nomult/NoMultList.java)
-ProtocolSupportPremiumLogin | [Github](https://github.com/ProtocolSupport/ProtocolSupportPremiumLogin/blob/master/src/premiumlogin/plugins/AuthMeNewHook.java)
 RPGGame-Plugin | [Github](https://github.com/AngelAZO/RPGGame-Plugin/blob/master/src/com/minephoenix/legacy/PlayerEvents.java)
 SinkBans | [Github](https://github.com/Static-Interface/SinkBans)
 UniversalChat | [Github](https://github.com/Phosphorus15/UniversalChat)
