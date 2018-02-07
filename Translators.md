@@ -15,7 +15,7 @@ gl | ?
 hu | @[rErEaT](https://github.com/rErEaT) @[montlikadani](https://github.com/montlikadani)
 id | @[DNx5](https://github.com/DNx5)
 it | @[Maxetto](https://github.com/Maxetto)
-ko | @[wolfwork](https://github.com/wolfwork)
+ko | @[wolfwork](https://github.com/wolfwork), @[Adeuran](https://github.com/Adeuran)
 lt | ?
 nl | @[timvisee](https://github.com/timvisee)
 pl | @[RikoDEV](https://github.com/RikoDEV)
