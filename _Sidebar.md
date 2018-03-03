@@ -12,6 +12,7 @@
   - [Forum integrations](Forum-integrations)
   - [Development team](Development-team)
   - [Translators](Translators)
+  - [Forge mods compatibility
   - [5.4 changelog](5.4-Changelog)
   - [5.3 changelog](5.3-Changelog)
   - [5.2 changelog](5.2-Changelog)
