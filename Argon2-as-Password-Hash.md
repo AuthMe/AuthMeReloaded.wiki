@@ -16,6 +16,7 @@ If you use one of the distributions listed below, you can use your package manag
 #### Debian based (Debian, Ubuntu, ...)
 
 `$ apt install libargon2-0-dev`
+`ln -s /usr/lib/x86_64-linux-gnu/libargon2.so /usr/lib/libargon2.so`
 
 #### NixOs
 
