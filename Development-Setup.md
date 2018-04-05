@@ -29,6 +29,14 @@ IntelliJ has a checkstyle plugin that nicely couples with our use of [Code Clima
 
 After this, checkstyle will automatically run on your IDE and rule violations will be shown as warnings.
 
+### Unit-Tests
+
+Some tests require an English language configuration. If your operation system language is something different than English and you're running the tests inside the IDE, some tests can fail, because the output for localized text formatting (i.e. date, time) can be different than the expected one. 
+
+- Go to Run -> "Edit-Configurations..." 
+- Click on Defaults -> JUnit
+- Add `-Duser.language=en` to `VM Options`. All **new** test configurations will reflect this setting.
+
 # Forking AuthMe
 - Tip: add the AuthMe repository which you've forked from to Git. Execute in console: `git remote add upstream https://github.com/AuthMe/AuthMeReloaded.git`. In IntelliJ use Ctrl+Shift+A > "fetch" and you will see the branches of your repository as well as of the AuthMe-Team.
 
