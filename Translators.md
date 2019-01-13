@@ -26,4 +26,4 @@ sk | @[Thymue](https://github.com/Thymue) @[tomasloksa](https://github.com/tomas
 tr | @[smt287](https://github.com/smt287) @[Twonox](https://github.com/Twonox) @[Legion64](https://github.com/Legion64)
 uk | @[Kixot14](https://github.com/Kixot14) @[Bodyash](https://github.com/Bodyash)
 vn | @[tuanjr](https://github.com/tuanjr) @[anhcraft](https://github.com/anhcraft) kythuat on Bukkit dev
-zh* | @[lifehome](https://github.com/lifehome) @[i998979](https://github.com/i998979); zhhk/zhmc: @[tsangsiuki12](https://github.com/tsangsiuki12); zhcn: @[Playhi](https://github.com/Playhi) @[SaltyfishEd](https://github.com/SaltyfishEd)
+zh* | zhhk: @[lifehome](https://github.com/lifehome); zhmc: @[tsangsiuki12](https://github.com/tsangsiuki12); zhcn: @[Playhi](https://github.com/Playhi) @[SaltyfishEd](https://github.com/SaltyfishEd)
