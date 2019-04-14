@@ -23,6 +23,7 @@ pt | @[ice41](https://github.com/ice41) @[rafael59r2](https://github.com/rafael5
 ro | @[nicuch](https://github.com/nicuch)
 ru | @[DardBrinza](https://github.com/DardBrinza) @[DenPim](https://github.com/DenPim) @[Bodyash](https://github.com/Bodyash) @[exys228](https://github.com/exys228) @[Jerozgen](https://github.com/Jerozgen) @[iSize1ce](https://github.com/iSize1ce) @[bykidi](https://github.com/bykidi)
 sk | @[Thymue](https://github.com/Thymue) @[tomasloksa](https://github.com/tomasloksa)
+sr | @[Neeonn](https://github.com/Neeonn)
 tr | @[smt287](https://github.com/smt287) @[Twonox](https://github.com/Twonox) @[Legion64](https://github.com/Legion64)
 uk | @[Kixot14](https://github.com/Kixot14) @[Bodyash](https://github.com/Bodyash)
 vn | @[tuanjr](https://github.com/tuanjr) @[anhcraft](https://github.com/anhcraft) kythuat on Bukkit dev
