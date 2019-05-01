@@ -3,7 +3,7 @@ This page is a technical description of how the commands of AuthMe are registere
 ### Overview
 The following overview shows the most important players in the command handling process.
 
-![Command handling overview](http://s33.postimg.org/t45b4jxbj/Untitled_Diagram.png)
+![Command handling overview](http://jalu.ch/ext/authme-docs/command_handling.png)
 
 
 ### Command registration
