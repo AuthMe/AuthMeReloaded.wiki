@@ -2,7 +2,7 @@ This page contains a list of _breaking changes_, i.e. of changes in AuthMe that 
 
 Version                       | Description
 ----------------------------- | ----------
-6.6.0 ([2019-05-02](https://github.com/AuthMe/AuthMeReloaded/commit/ce4bb43dee62c28746a09ecee259a07cc2c86b13)) | Removed support for bPermissions.
+5.6.0 ([2019-05-02](https://github.com/AuthMe/AuthMeReloaded/commit/ce4bb43dee62c28746a09ecee259a07cc2c86b13)) | Removed support for bPermissions.
 5.5.1 ([2018-11-30](https://github.com/AuthMe/AuthMeReloaded/commit/650a97647afd592fe429c02376ecec41a3a56474)) | Removed support for legacy Flat file storage. Use previous versions to convert beforehand.
 5.5.1 ([2018-11-30](https://github.com/AuthMe/AuthMeReloaded/commit/c11e4b9f1554995b49baf840281564cfd95deb8c)) | Removed support for 1.7
 5.4 ([2017-08-31](https://github.com/AuthMe/AuthMeReloaded/commit/b96ae61697f79c22c053dc174edfab4ff84a86c0)) | Removed hook for PermissionsBukkit
