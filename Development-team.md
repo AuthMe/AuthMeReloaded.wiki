@@ -6,7 +6,7 @@
 ------------ | ------------ | --------------------------
 @ljacqu      |              | main developer
 @sgdc3       | Gabriele C.  | project manager, developer
-@HexelDev    |              | developer
+@Hex3l       |              | developer
 @games647    |              | developer
 
 **Inactive members:**
