@@ -9,4 +9,4 @@ Quick links for AuthMe users:
 
 You can find all Wiki pages in the bar on the right-hand side.
 
-![](http://jalu.ch/ext/authme-docs/authme_logo.png)
+![](https://cdn.authme.eu/logo.png)
