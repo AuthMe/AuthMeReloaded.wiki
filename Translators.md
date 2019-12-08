@@ -3,21 +3,21 @@ Language | Translators
 bg | @[JunkyBulgaria](https://github.com/JunkyBulgaria) @[Krokit](https://github.com/Krokit) @[tzerber](https://github.com/tzerber)
 br | @[DeathrushW](https://github.com/DeathrushW) @[RoinujNosde](https://github.com/RoinujNosde) @[nathampa0909](https://github.com/nathampa0909) @[evernife](https://github.com/evernife) @[Eufranio](https://github.com/Eufranio)
 cz | @[koca2000](https://github.com/koca2000)
-de | @[Platinteufel](https://github.com/Platinteufel) @[EvilOlaf](https://github.com/EvilOlaf) @[irobin591](https://github.com/irobin591) @[dboecker](https://github.com/dboecker)
+de | @[Platinteufel](https://github.com/Platinteufel) @[EvilOlaf](https://github.com/EvilOlaf) @[irobin591](https://github.com/irobin591) @[dboecker](https://github.com/dboecker) @[Wunderharke](https://github.com/Wunderharke)
 en | —
 eo | @[Foorack](https://github.com/Foorack) @[Fer22f](https://github.com/Fer22f)
 es | @[MineSAT](https://github.com/MineSAT) @[iStrqfingRD](https://github.com/iStrqfingRD)
 et | @[Rvcboy](https://github.com/Rvcboy) @[Bl4ckSpr4y](https://github.com/Bl4ckSpr4y) @[RainyRainer](https://github.com/RainyRainer)
 eu | galaipa on Bukkit Dev (see commit `2119523`)
 fi | ?
-fr | @[Twonox](https://github.com/Twonox)
+fr | @[Twonox](https://github.com/Twonox) @[MaximeMichaud](https://github.com/MaximeMichaud)
 gl | ?
 hu | @[rErEaT](https://github.com/rErEaT) @[montlikadani](https://github.com/montlikadani)
 id | @[DNx5](https://github.com/DNx5) @[gemerfoxy](https://github.com/gemerfoxy)
 it | @[Maxetto](https://github.com/Maxetto)
 ko | @[wolfwork](https://github.com/wolfwork) @[Adeuran](https://github.com/Adeuran) @[PtrKR](https://github.com/PtrKR)
 lt | ?
-nl | @[timvisee](https://github.com/timvisee)
+nl | @[timvisee](https://github.com/timvisee) @[jordieh](https://github.com/jordieh)
 pl | @[RikoDEV](https://github.com/RikoDEV)
 pt | @[ice41](https://github.com/ice41) @[rafael59r2](https://github.com/rafael59r2)
 ro | @[nicuch](https://github.com/nicuch)
