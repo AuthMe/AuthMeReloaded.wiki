@@ -2,6 +2,7 @@ This page contains a list of _breaking changes_, i.e. of changes in AuthMe that 
 
 Version                       | Description
 ----------------------------- | ----------
+5.6.0 ([2019-12-12](https://github.com/AuthMe/AuthMeReloaded/commit/e05c07799db44de11fe7710af0df4645487dc4bf)) | LuckPerms 5 now supported; LuckPerms 4 no longer compatible.
 5.6.0 ([2019-08-11](https://github.com/AuthMe/AuthMeReloaded/commit/d30580d5d45a33d17912b471c1956a050194d024)) | Removed support for CraftBukkit, use Paper or Spigot instead.
 5.6.0 ([2019-05-02](https://github.com/AuthMe/AuthMeReloaded/commit/ce4bb43dee62c28746a09ecee259a07cc2c86b13)) | Removed support for bPermissions.
 5.5.1 ([2018-11-30](https://github.com/AuthMe/AuthMeReloaded/commit/650a97647afd592fe429c02376ecec41a3a56474)) | Removed support for legacy Flat file storage. Use previous versions to convert beforehand.
