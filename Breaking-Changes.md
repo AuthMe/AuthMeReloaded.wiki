@@ -2,7 +2,7 @@ This page contains a list of _breaking changes_, i.e. of changes in AuthMe that 
 
 Version                       | Description
 ----------------------------- | ----------
-5.6.0 ([2020-01-21](https://github.com/AuthMe/AuthMeReloaded/commit/a43127dd2b9f8eb47706d8df71336d8ebee13dc3)) | The MaxMind GeoIp database now requires a (free) license key, so protection will be disabled by default
+5.6.0 ([2020-01-21](https://github.com/AuthMe/AuthMeReloaded/commit/a43127dd2b9f8eb47706d8df71336d8ebee13dc3)) | The MaxMind GeoIp database now requires a (free) license key, so protection will be disabled by default.
 5.6.0 ([2019-12-12](https://github.com/AuthMe/AuthMeReloaded/commit/e05c07799db44de11fe7710af0df4645487dc4bf)) | LuckPerms 5 now supported; LuckPerms 4 no longer compatible.
 5.6.0 ([2019-08-11](https://github.com/AuthMe/AuthMeReloaded/commit/d30580d5d45a33d17912b471c1956a050194d024)) | Removed support for CraftBukkit, use Paper or Spigot instead.
 5.6.0 ([2019-05-02](https://github.com/AuthMe/AuthMeReloaded/commit/ce4bb43dee62c28746a09ecee259a07cc2c86b13)) | Removed support for bPermissions.
