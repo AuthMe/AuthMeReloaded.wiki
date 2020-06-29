@@ -8,7 +8,7 @@ en | —
 eo | @[Foorack](https://github.com/Foorack) @[Fer22f](https://github.com/Fer22f)
 es | @[MineSAT](https://github.com/MineSAT) @[iStrqfingRD](https://github.com/iStrqfingRD)
 et | @[Rvcboy](https://github.com/Rvcboy) @[Bl4ckSpr4y](https://github.com/Bl4ckSpr4y) @[RainyRainer](https://github.com/RainyRainer)
-eu | galaipa on Bukkit Dev (see commit `2119523`)
+eu | @[galaipa](https://github.com/galaipa)
 fi | ?
 fr | @[Twonox](https://github.com/Twonox) @[MaximeMichaud](https://github.com/MaximeMichaud)
 gl | ?
