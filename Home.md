@@ -9,4 +9,4 @@ Quick links for AuthMe users:
 
 You can find all Wiki pages in the bar on the right-hand side.
 
-![](https://cdn.authme.eu/logo.png)
+![](https://github.com/AuthMe/AuthMeReloaded/blob/master/wallpaper.png?raw=true)
