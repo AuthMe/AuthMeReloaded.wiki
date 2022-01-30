@@ -23,7 +23,7 @@ IntelliJ has a checkstyle plugin that nicely couples with our use of [Code Clima
 
 - Ctrl+Shift+A, type "Plugins" and search for "Checkstyle". If it doesn't appear click on "Search repositories."
 - Install Checkstyle-IDEA
-- In File > Settings > Other Settings > Checkstyle, add the configuration file (.checkstyle.xml). Don't forget to check the "Active" checkbox.
+- In File > Settings > Tools > Checkstyle, add the configuration file (.checkstyle.xml). Don't forget to check the "Active" checkbox.
 
 After this, checkstyle will automatically run on your IDE and rule violations will be shown as warnings.
 
@@ -41,7 +41,7 @@ Some tests require an English language configuration. If your operation system l
 - Do not commit _any_ changes to your master. Use it only to keep in sync with the upstream repo. This way you can always pull new changes from the parent repo into your local master without any conflicts. Then you can merge your local master with your custom branches to keep them up to date.
   - If you commit changes to your fork's master directly, you will generate a merge commit every time you pull new changes from AuthMe/AuthMeReloaded into your local master. This creates unnecessary noise in the Git history and generates ugly pull requests.
 
-# Debugging AuthMe in IntelliJ
+# Debugging AuthMe in IntelliJ (outdated)
 See _[Run Configuration to Debug Bukkit/Minecraft Plugin in IntelliJ IDEA](http://stackoverflow.com/a/29945539)_ on StackOverflow.
 
 If you get `ClassDefNotFoundError`, make sure you extract all dependencies into the JAR. Right-click the dependencies on the right and select "Extract Into Output Root." Then move them inside the JAR file.
