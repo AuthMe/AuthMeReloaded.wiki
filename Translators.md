@@ -16,7 +16,7 @@ hu | @[rErEaT](https://github.com/rErEaT) @[montlikadani](https://github.com/mon
 id | @[DNx5](https://github.com/DNx5) @[gemerfoxy](https://github.com/gemerfoxy)
 it | @[Maxetto](https://github.com/Maxetto)
 ko | @[wolfwork](https://github.com/wolfwork) @[Adeuran](https://github.com/Adeuran) @[PtrKR](https://github.com/PtrKR)
-lt | ?
+lt | @[ItsLukassz](https://github.com/ItsLukassz)
 nl | @[timvisee](https://github.com/timvisee) @[jordieh](https://github.com/jordieh)
 pl | @[RikoDEV](https://github.com/RikoDEV)
 pt | @[ice41](https://github.com/ice41) @[rafael59r2](https://github.com/rafael59r2)
