@@ -2,18 +2,19 @@
 
 **Active members:**
 
-**Nickname** | **Realname** | **Role**
------------- | ------------ | --------------------------
-@ljacqu      |              | main developer
-@sgdc3       | Gabriele C.  | project manager, developer
-@Hex3l       |              | developer
-@games647    |              | developer
+**Nickname** | **Role**
+------------ | --------------------------
+@sgdc3       | project manager, developer
+@ljacqu      | developer
+@Hex3l       | developer
+@games647    | developer
+@HaHaWTH     | developer 
 
 **Inactive members:**
 
-**Nickname** | **Realname** | **Role**
------------- | ------------ | --------------------------
-@Xephi       | Alexandre Vanhecke | project owner, main developer
-@DNx5        |              | developer
-@Gnat008     |              | developer
-@timvisee    |              | developer
+**Nickname** | **Role**
+------------ | --------------------------
+@Xephi       | project owner, developer
+@DNx5        | developer
+@Gnat008     | developer
+@timvisee    | developer
